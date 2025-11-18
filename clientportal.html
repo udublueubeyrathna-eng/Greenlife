@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login - GreenLife Wellness Center</title>
+  <link rel="stylesheet" href="loginclient.css" />
+</head>
+
+<body>
+
+  <header>
+    <section id="header">
+      <nav>
+        <a href="index.html"><img src="index image/greenlife_wellness_transparent.png"></a>
+        <div>
+          <ul id="navbar">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Aboutus.html">About</a></li>
+            <li><a href="servicespage.html">Service</a></li>
+            <li><a href="contactus.html">Contact Us</a></li>
+            <li><a class="active" href="clientportal.html">Login</a></li>
+            <li><a href="Appoinment.html">Booking Appointment</a></li>
+            <li><a href="questions_answers.php">Q&A</a></li>
+          </ul>
+        </div>
+      </nav>
+    </section>
+  </header>
+
+  <section class="login-section">
+    <div class="login-container">
+      <h2>Welcome Back</h2>
+      <p>Please log in to access your account</p>
+      <form action="login.php" method="post" class="login-form">
+        <input type="email" name="email" placeholder="Email Address" required />
+        <input type="password" name="password" placeholder="Password" required />
+        <button type="submit">Login</button>
+        <p class="forgot">Don't have an account? <a href="Account.html">Create one</a></p>
+      </form>
+    </div>
+  </section>
+
+  <footer id="footer">
+    <div class="footer-container">
+      <div class="footer-about">
+        <h4>GreenLife Wellness Center</h4>
+        <p>Empowering your wellness journey through holistic healing and expert care.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Aboutus.html">About Us</a></li>
+          <li><a href="servicespage.html">Services</a></li>
+          <li><a href="contactus.html">Contact</a></li>
+          <li><a href="clientportal.html">Login</a></li>
+          <li><a href="Appoinment.html">Booking Appointment</a></li>
+          <li><a href="questions_answers.php">Q & A</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p>Phone: +94 77 966 1960</p>
+        <p>Email: greenlifewellness@gmail.com</p>
+        <p>Location: Colombo, Sri Lanka</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 GreenLife Wellness Center. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>

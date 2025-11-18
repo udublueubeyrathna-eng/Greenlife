@@ -1,0 +1,93 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f2fdf6;
+  color: #2a2a2a;
+  padding: 20px;
+}
+
+h2 {
+  color: #00796b;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+h3 {
+  margin-top: 40px;
+  color: #004d40;
+  border-left: 6px solid #4db6ac;
+  padding-left: 10px;
+  font-size: 22px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: #ffffff;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+th {
+  background-color: #004d40;
+  color: white;
+  padding: 10px;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+  background-color: #e0f2f1;
+}
+
+form textarea {
+  width: 100%;
+  margin-top: 5px;
+  padding: 8px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  margin-top: 5px;
+  padding: 8px 12px;
+  background: #00796b;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #004d40;
+}
+
+
+.logout-container {
+  text-align: right;
+  margin-bottom: 20px;
+}
+
+.logout-container form {
+  display: inline;
+}
+
+.logout-container button {
+  padding: 6px 14px;
+  background-color: red;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: auto;
+  min-width: 80px;
+  transition: background-color 0.3s ease;
+}
+
+.logout-container button:hover {
+  background-color: darkred;
+}

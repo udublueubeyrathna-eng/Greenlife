@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Booking Appointment | GreenLife Wellness Center</title>
+  <link rel="stylesheet" href="appoinment.css" />
+</head>
+
+<body>
+  <header>
+    <section id="header">
+      <nav>
+        <a href="index.html"> <img src="index image/greenlife_wellness_transparent.png"> </a>
+        <div>
+          <ul id="navbar">
+            <li> <a href="index.html">Home</a> </li>
+            <li> <a href="Aboutus.html">About</a> </li>
+            <li> <a href="servicespage.html">Service </a> </li>
+            <li> <a href="contactus.html">Contact Us</a> </li>
+            <li> <a href="clientportal.html">Login</a> </li>
+            <li> <a class="active" href="Appoinment.html">Booking Appointment</a> </li>
+            <li><a href="questions_answers.php">Q&A</a></li>
+
+          </ul>
+        </div>
+      </nav>
+    </section>
+  </header>
+
+  <section class="booking-section">
+    <div class="booking-container">
+      <h2>Book an Appointment</h2>
+      <p>Fill out the form below and we'll contact you shortly to confirm your appointment.</p>
+      <form class="booking-form" action="book_appoinment.php" method="POST">
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" name="fullname" required />
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" required />
+
+        <label for="service">Select Service</label>
+        <select id="service" name="service" required>
+          <option value="">-- Please Choose --</option>
+          <option value="Physical Therapy">Physical Therapy</option>
+          <option value="Yoga & Meditation">Yoga & Meditation</option>
+          <option value="Ayurvedic Therapy">Ayurvedic Therapy</option>
+           <option value="Massage Therapy">Massage Therapy</option>
+            <option value="Nutrition and Lifestyle Counseling">Nutrition and Lifestyle Counseling</option>
+             <option value="Aromatherapy">Aromatherapy</option>
+              <option value="Acupuncture">Acupuncture</option>
+        </select>
+
+
+        <label for="therapist">Select Therapist</label>
+        <select id="therapist" name="therapist" required>
+          <option value="">-- Please Choose --</option>
+          <option value="Dr.Reeza Khan">Dr.Reeza Khan</option>
+          <option value="Dr.Kevin Cullen">Dr.Kevin Cullen</option>
+          <option value="Dr.Nilmini Gunawardana">Dr.Nilmini Gunawardana</option>
+          <option value="Dr.Widath Amarakoon">Dr.Widath Amarakoon</option>
+          <option value="Dr.tharushi senanayaka">Dr.tharushi senanayaka</option>
+          <option value="Dr.Nisansala perera">Dr.Nisansala perera</option>
+          <option value="Dr.Sahan Jayawardana">Dr.Sahan Jayawardana</option>
+        </select>
+
+
+
+        <label for="date">Preferred Date</label>
+        <input type="date" id="date" name="date" required />
+
+        <label for="message">Additional Notes</label>
+        <textarea id="message" name="message" rows="4" placeholder="Optional..."></textarea>
+
+        <button type="submit">Book Now</button>
+      </form>
+    </div>
+  </section>
+
+  <footer id="footer">
+    <div class="footer-container">
+      <div class="footer-about">
+        <h4>GreenLife Wellness Center</h4>
+        <p>Empowering your wellness journey through holistic healing <br>
+          and expert care.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Aboutus.html">About Us</a></li>
+          <li><a href="servicespage.html">Services</a></li>
+          <li><a href="contactus.html">Contact</a></li>
+          <li><a href="clientportal.html">Login</a></li>
+          <li><a href="Appoinment.html">Booking Appoinment</a></li>
+          <li><a href="questions_answers.php">Q & A</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p>Phone: +94 77 966 1960</p>
+        <p>Email: greenlifewellness@gmail.com</p>
+        <p>Location: Colombo, Sri Lanka</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 GreenLife Wellness Center. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>
